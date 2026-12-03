@@ -1,5 +1,7 @@
 # Devcontainer Docker image
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 **Build script for a Docker image for use in devcontainers.**
 
 The built Docker image is based on Debian slim and it installs the CLI profile
