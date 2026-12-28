@@ -77,6 +77,9 @@ host, rather than in the devcontainer (which doesn't have Docker).
 - MUST NOT commit a Docker Hub access token. Treat it like a password.
   Regenerate immediately via Docker Hub account settings if one leaks.
 
+- Agents SHOULD use `tmp/` at the repository root as their scratchpad. Create
+  the directory as needed. Git ignores its contents.
+
 ## References
 
 The following technical standards (TS) govern this project. Fetch and ingest

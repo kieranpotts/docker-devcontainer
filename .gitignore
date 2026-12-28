@@ -10,4 +10,8 @@
 # software stacks here: https://github.com/github/gitignore
 #
 
+# Log files.
 build.log
+
+# Temporary files.
+tmp/*
