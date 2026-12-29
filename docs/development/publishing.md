@@ -1,18 +1,19 @@
 # Publishing
 
-Images are hosted on [Docker Hub](https://hub.docker.com/r/kieranpotts/devcontainer).
+Images are hosted on
+[Docker Hub](https://hub.docker.com/r/kieranpotts/devcontainer).
 
 To publish images to Docker Hub, you must have a Docker Hub account and a
 personal access token. Follow the steps below to create a new token:
 
-1. Log in to [hub.docker.com](https://hub.docker.com).
-2. Click on your username in the top-right → **Account Settings**.
-3. Go to **Personal Access Tokens**.
-4. Click **Generate New Token**.
-5. Name it (eg. `CI image publishing`).
-6. Set permission to **Read & Write**, or **Admin** if using teams.
-7. Click **Generate**.
-8. Copy the token. It is shown in plain text once only.
+1.  Log in to [hub.docker.com](https://hub.docker.com).
+2.  Click on your username in the top-right → **Account Settings**.
+3.  Go to **Personal Access Tokens**.
+4.  Click **Generate New Token**.
+5.  Name it (eg. `CI image publishing`).
+6.  Set permission to **Read & Write**, or **Admin** if using teams.
+7.  Click **Generate**.
+8.  Copy the token. It is shown in plain text once only.
 
 > [!IMPORTANT]
 > Treat the token like a password. Do not commit it to version control.

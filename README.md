@@ -20,6 +20,7 @@ This image is intended to be used as a base image for a devcontainer. To use it,
 add the following Dockerfile to your repository:
 
 **.devcontainer/Dockerfile**
+
 ```Dockerfile
 FROM kieranpotts/devcontainer:latest
 
@@ -39,6 +40,7 @@ Add the following devcontainer configuration. The container's user is set to
 `code` and the workspace is mounted at `/workspace`:
 
 **.devcontainer/devcontainer.json**
+
 ```json
 {
   "remoteUser": "code",
