@@ -45,9 +45,10 @@ The built image is consumed by the devcontainer config in the
 `make build` and `make publish` need Docker, so run them in a terminal on the
 host, rather than in the devcontainer (which doesn't have Docker).
 
-- **`make build`** — Builds the image. Takes the bootstrap and dotfiles versions,
-  matching tags in the `bootstrap` and `dotfiles` repositories respectively,
-  from the `BOOTSTRAP_VERSION` and `DOTFILES_VERSION` environment variables.
+- **`make build`** — Builds the image. Takes the bootstrap and dotfiles
+  versions, matching tags in the `bootstrap` and `dotfiles` repositories
+  respectively, from the `BOOTSTRAP_VERSION` and `DOTFILES_VERSION` environment
+  variables.
 
 - **`make publish`** — Publishes the built image to Docker Hub. Requires
   `DOCKER_USERNAME` and `DOCKER_TOKEN` to be set, and the HEAD commit to be
@@ -56,6 +57,9 @@ host, rather than in the devcontainer (which doesn't have Docker).
 - **`make version`** — Tag a release point. Interactive. Moves the
   `CHANGELOG.md` "Unreleased" entries under the new version, commits, and
   creates an annotated tag, without pushing.
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
 
 ## Rules
 
