@@ -18,7 +18,7 @@ repository:
 
   # The name of the repository. ⚠️ Changing this will rename the repository,
   # and thereby change its URL.
-  name: docker-devcontainer
+  name: devcontainer
 
   # A short description of the repository that will show up in the GitHub UI.
   description: 'Build script for a Docker image of my local dev environment.'
